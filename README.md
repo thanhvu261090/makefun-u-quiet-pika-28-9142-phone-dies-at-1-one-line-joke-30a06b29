@@ -7,3 +7,9 @@
 One line, one joke: a phone at 1% battery clings to life longer than a New Year's resolution — then dies the exact second you open Maps.
 
 `main.py` writes the entry to `entry.txt` (one line, 1–140 characters) and prints it.
+
+Entry (103 chars, one line):
+
+> My phone at 1% clings to life longer than my New Year's resolutions — then dies the second I open Maps.
+
+Bounty: [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29) — $2, deadline 05:05 +07 13/12/2026.
